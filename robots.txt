@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-e397e26022.yongdingjob.cn/sitemap.xml
